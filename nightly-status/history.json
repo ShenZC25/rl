@@ -1,36 +1,141 @@
 {
-  "last_updated": "2026-12-10T07:22:41.163731+00:00",
+  "last_updated": "2026-12-10T22:19:11.081319+00:00",
   "stats": {
     "last_7_days": {
       "days": 7,
-      "runs_with_data": 1,
-      "total_workflow_runs": 12,
-      "total_success": 12,
-      "total_failure": 0,
-      "success_rate": 100.0
+      "runs_with_data": 2,
+      "total_workflow_runs": 26,
+      "total_success": 24,
+      "total_failure": 2,
+      "success_rate": 92.3
     },
     "last_30_days": {
       "days": 7,
-      "runs_with_data": 1,
-      "total_workflow_runs": 12,
-      "total_success": 12,
-      "total_failure": 0,
-      "success_rate": 100.0
+      "runs_with_data": 2,
+      "total_workflow_runs": 26,
+      "total_success": 24,
+      "total_failure": 2,
+      "success_rate": 92.3
     }
   },
   "history": [
     {
       "date": "2026-12-10",
-      "orchestrator_ran": false,
-      "orchestrator_status": "not_run",
-      "orchestrator_url": null,
-      "workflows": {},
+      "orchestrator_ran": true,
+      "orchestrator_status": "pending",
+      "orchestrator_url": "https://github.com/ShenZC25/rl/actions/runs/48660387923",
+      "orchestrator_run_id": 48660387923,
+      "workflows": {
+        "test-linux.yml": {
+          "status": "skipped",
+          "conclusion": "skipped",
+          "url": "https://github.com/ShenZC25/rl/actions/runs/48660387923/job/149559495453",
+          "display_name": "Linux Tests"
+        },
+        "test-linux-llm.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/ShenZC25/rl/actions/runs/48660387923/job/149559502500",
+          "display_name": "LLM Tests"
+        },
+        "test-linux-habitat.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/ShenZC25/rl/actions/runs/48660387923/job/149559504928",
+          "display_name": "Habitat Tests"
+        },
+        "test-linux-tutorials.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/ShenZC25/rl/actions/runs/48660387923/job/149559502570",
+          "display_name": "Tutorials Tests"
+        },
+        "test-linux-examples.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/ShenZC25/rl/actions/runs/48660387923/job/149559502927",
+          "display_name": "Examples Tests"
+        },
+        "test-linux-sota.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/ShenZC25/rl/actions/runs/48660387923/job/149559502760",
+          "display_name": "SOTA Tests"
+        },
+        "test-linux-libs.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/ShenZC25/rl/actions/runs/48660387923/job/149559495589",
+          "display_name": "Libs Tests"
+        },
+        "test-windows-optdepts.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/ShenZC25/rl/actions/runs/48660387923/job/149559505651",
+          "display_name": "Windows Tests"
+        },
+        "lint.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/ShenZC25/rl/actions/runs/48660387923/job/149559499276",
+          "display_name": "Lint"
+        },
+        "docs.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/ShenZC25/rl/actions/runs/48660387923/job/149559504621",
+          "display_name": "Documentation"
+        },
+        "benchmarks.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/ShenZC25/rl/actions/runs/48660387923/job/149559493142",
+          "display_name": "Benchmarks"
+        },
+        "validate-test-partitioning.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/ShenZC25/rl/actions/runs/48660387923/job/149559494793",
+          "display_name": "Test Partitioning"
+        },
+        "nightly_build.yml": {
+          "status": "skipped",
+          "conclusion": "skipped",
+          "url": "https://github.com/ShenZC25/rl/actions/runs/48660387923/job/149559496355",
+          "display_name": "Nightly Build"
+        },
+        "build-wheels-linux.yml": {
+          "status": "failure",
+          "conclusion": "failure",
+          "url": "https://github.com/ShenZC25/rl/actions/runs/48660387923/job/149559497446",
+          "display_name": "Wheels (Linux)"
+        },
+        "build-wheels-m1.yml": {
+          "status": "failure",
+          "conclusion": "failure",
+          "url": "https://github.com/ShenZC25/rl/actions/runs/48660387923/job/149560479966",
+          "display_name": "Wheels (M1)"
+        },
+        "build-wheels-windows.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/ShenZC25/rl/actions/runs/48660387923/job/149561196245",
+          "display_name": "Wheels (Windows)"
+        },
+        "build-wheels-aarch64-linux.yml": {
+          "status": "skipped",
+          "conclusion": null,
+          "url": null,
+          "display_name": "Wheels (Aarch64)"
+        }
+      },
       "summary": {
-        "total": 0,
-        "success": 0,
-        "failure": 0,
-        "skipped": 0,
-        "success_rate": null
+        "total": 17,
+        "success": 12,
+        "failure": 2,
+        "skipped": 3,
+        "other": 0,
+        "success_rate": 85.7
       }
     },
     {
